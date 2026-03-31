@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.875rem;
+    /* Page background: #F3F6F9 */
+    --background: 0.965 0.009 247;
+    --foreground: 0.14 0.025 258;
+    /* Card: white */
+    --card: 1 0 0;
+    --card-foreground: 0.14 0.025 258;
+    --popover: 1 0 0;
+    --popover-foreground: 0.14 0.025 258;
+    /* Primary blue: #2F80ED */
+    --primary: 0.56 0.19 259;
+    --primary-foreground: 1 0 0;
+    /* Secondary teal: #1FB6C9 */
+    --secondary: 0.7 0.1 200;
+    --secondary-foreground: 1 0 0;
+    --muted: 0.94 0.01 247;
+    /* Secondary text: #6B7280 */
+    --muted-foreground: 0.52 0.013 265;
+    --accent: 0.93 0.04 259;
+    --accent-foreground: 0.56 0.19 259;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+    /* Border: #E5E7EB */
+    --border: 0.93 0.013 247;
+    --input: 0.93 0.013 247;
+    --ring: 0.56 0.19 259;
+    --chart-1: 0.56 0.19 259;
+    --chart-2: 0.7 0.1 200;
+    --chart-3: 0.65 0.15 220;
+    --chart-4: 0.72 0.18 150;
+    --chart-5: 0.75 0.17 60;
+    --sidebar: 0.965 0.009 247;
+    --sidebar-foreground: 0.14 0.025 258;
+    --sidebar-primary: 0.56 0.19 259;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.93 0.04 259;
+    --sidebar-accent-foreground: 0.56 0.19 259;
+    --sidebar-border: 0.93 0.013 247;
+    --sidebar-ring: 0.56 0.19 259;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
